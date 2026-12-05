@@ -1,32 +1,110 @@
-# Deepak Portfolio
+# Deepak Gupta — Developer Portfolio
 
-A personal portfolio website built to showcase projects, skills, certifications, and contact details.
+A personal portfolio website showcasing my work, technical skills, projects, certifications, education, and experience as a Full-Stack Developer.
 
-## Live Demo
+## 🌐 Live Demo
 
-- https://deepak-portfolio-red.vercel.app/
+**[View Portfolio](https://deepak-portfolio.deepak2006gupta.workers.dev/)**
 
-## Features
+Previous deployment: [Vercel](https://deepak-portfolio-red.vercel.app/)
 
-- Responsive single-page portfolio layout
-- Project showcase with button links
-- Skills and certifications sections
-- Contact form that opens the user's email client
-- Resume button in the profile card
+## ✨ Features
 
-## Tech Stack
+- Premium dark-themed, responsive single-page design
+- Personal introduction and developer profile
+- Dedicated projects showcase with GitHub repository links
+- Technical skills organized by category
+- Education and internship experience
+- Certifications and professional credentials
+- Contact section with email, GitHub, and LinkedIn links
+- Mobile-friendly navigation
+- Scroll-based reveal animations
+- Accessibility-conscious styling and reduced-motion support
 
-- HTML
-- CSS
-- JavaScript
+## 🛠️ Tech Stack
 
-## Project Structure
+| Technology | Purpose |
+|---|---|
+| HTML5 | Page structure and semantic markup |
+| CSS3 | Responsive styling, layouts, animations |
+| JavaScript | Navigation and interactive functionality |
+| Google Fonts | Typography |
+| Cloudflare Workers | Hosting and deployment |
+| Git & GitHub | Version control and source code |
 
-- `index.html` - Main portfolio page
-- `styles.css` - Site styling
-- `script.js` - Scroll and contact form behavior
-- `Galary/` - Profile and gallery images
+## 🚀 Featured Projects
 
-## Notes
+| Project | Description | Repository |
+|---|---|---|
+| CinePass | Microservices-based movie ticket booking and seat allocation system | [GitHub](https://github.com/deepak2006gupta/Cinepass-Backend) |
+| VidStream | Node.js backend project with authentication and database resilience | [GitHub](https://github.com/deepak2006gupta/stream-backend) |
+| SeniCare | Explainable multi-agent AI eldercare decision-support prototype | [GitHub](https://github.com/deepak2006gupta/SeniCare) |
+| E-Voting System | Online voting application with authentication and election management | [GitHub](https://github.com/deepak2006gupta/E-Voting) |
+| E-Learning Platform | Learning platform built using the MERN stack | [GitHub](https://github.com/deepak2006gupta/E-learning-platform) |
 
-The site is deployed on Vercel at the live demo link above.
+## 🎓 Certifications
+
+- AWS Certified Cloud Practitioner — Amazon Web Services
+- IBM Machine Learning Professional Certificate — Coursera
+- PostgreSQL for Everybody Specialization — University of Michigan, Coursera
+- Introduction to Machine Learning — NPTEL, IIT Madras
+
+## 📁 Project Structure
+
+```text
+Deepak-Portfolio/
+│
+├── Galary/
+│   └── ProfilePic.jpeg
+│
+├── index.html
+├── styles.css
+├── script.js
+└── README.md
+```
+
+## 💻 Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/deepak2006gupta/Deepak-Portfolio.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Deepak-Portfolio
+   ```
+
+3. Start a local development server:
+
+   ```bash
+   python -m http.server 5500
+   ```
+
+4. Open in your browser:
+
+   ```text
+   http://localhost:5500
+   ```
+
+Alternatively, open `index.html` using VS Code Live Server.
+
+## 🚀 Deployment
+
+The portfolio is hosted using Cloudflare Workers with static asset hosting.
+
+- Hosting: Cloudflare
+- Live URL: `https://deepak-portfolio.deepak2006gupta.workers.dev/`
+- Source code: GitHub
+
+## 📬 Connect With Me
+
+- **GitHub:** [deepak2006gupta](https://github.com/deepak2006gupta)
+- **LinkedIn:** [Deepak Prasad Gupta](https://www.linkedin.com/in/deepak-prasad-gupta)
+- **Email:** 2400030550cse1@gmail.com
+
+---
+
+**Built with curiosity, consistency, and a passion for software engineering.**
