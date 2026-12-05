@@ -1,223 +1,627 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Deepak Prasad Gupta, a Computer Science and Engineering student focused on full-stack development, machine learning, and scalable database systems." />
-  <title>Deepak Prasad Gupta | Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <div class="background-orb orb-one"></div>
-  <div class="background-orb orb-two"></div>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <header class="topbar">
-    <a class="brand" href="#home">DPG</a>
-    <nav class="nav" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#contact">Contact</a>
+  <meta name="description" content="Deepak Gupta — Full-Stack Developer building scalable backend systems, modern web applications and cloud-native solutions.">
+  <meta name="theme-color" content="#09090b">
+
+  <meta property="og:title" content="Deepak Gupta | Full-Stack Developer">
+  <meta property="og:description" content="Building reliable software, scalable systems and meaningful digital experiences.">
+  <meta property="og:type" content="website">
+
+  <title>Deepak Gupta | Full-Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <div class="background-grid" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="brand">
+        <span class="brand-mark">DG</span>
+        <span>Deepak Gupta<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false"
+        aria-controls="navLinks">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
+      </div>
     </nav>
   </header>
 
-  <main id="home">
-    <section class="hero reveal">
-      <div class="hero-copy">
-        <p class="eyebrow">Portfolio Website</p>
-        <h1>Building full-stack systems with clean code, data, and practical engineering.</h1>
-        <p class="hero-text">
-          I'm Deepak Prasad Gupta, a Computer Science and Engineering student at KL University.
-          I build responsive web applications, REST APIs, machine learning pipelines, and scalable
-          database systems with a strong foundation in data structures and algorithms.
+  <main>
+
+    <!-- HERO -->
+    <section class="hero container section" id="home">
+      <div class="hero-content reveal">
+        <div class="availability">
+          <span class="status-dot"></span>
+          Available for opportunities
+        </div>
+
+        <p class="eyebrow">FULL-STACK DEVELOPER · SOFTWARE ENGINEERING</p>
+
+        <h1>
+          Building digital
+          <span class="gradient-text">experiences</span>
+          that solve real problems.
+        </h1>
+
+        <p class="hero-description">
+          I'm Deepak Gupta, a Computer Science student and Full-Stack
+          Developer passionate about building scalable backend systems,
+          modern web applications and practical software solutions.
         </p>
+
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">View Projects</a>
-          <a class="button button-secondary" href="#contact">Contact Me</a>
+          <a href="#projects" class="btn btn-primary">
+            Explore my work <span>↗</span>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            Get in touch
+          </a>
         </div>
-        <ul class="hero-stats" aria-label="Highlights">
-          <li><strong>9.38</strong><span>current CGPA</span></li>
-          <li><strong>5+</strong><span>featured projects</span></li>
-          <li><strong>2 Star</strong><span>CodeChef rating</span></li>
-        </ul>
+
+        <div class="hero-socials">
+          <a href="https://github.com/deepak2006gupta"
+             target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/deepak-prasad-gupta"
+             target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
       </div>
 
-      <aside class="hero-card">
+      <div class="hero-visual reveal">
         <div class="profile-card">
-          <div class="profile-badge">Open to internships and collaborations</div>
-          <div class="profile-avatar">
-            <img src="Galary/ProfilePic.jpeg" alt="Deepak Prasad Gupta" />
+          <div class="profile-card-top">
+            <span class="mono-label">DEVELOPER PROFILE</span>
+            <span class="profile-indicator"></span>
           </div>
-          <h2>Deepak Prasad Gupta</h2>
-          <p>CSE Student | Full-Stack Developer | Java Developer | ML Enthusiast</p>
-          <div class="profile-meta">
-            <span>KL University, Vijayawada</span>
-            <span>B.Tech CSE 2024-2028</span>
+
+          <div class="profile-image-wrapper">
+            <img src="Galary/ProfilePic.jpeg"
+                 alt="Portrait of Deepak Gupta">
           </div>
-          <div class="profile-actions">
-            <a class="button button-secondary" href="https://drive.google.com/file/d/1aJxvEh0G0kUAJCT3gUyanxZRLUPhkQQD/view?usp=sharing" target="_blank" rel="noreferrer">View Resume</a>
+
+          <h2>Deepak Gupta</h2>
+          <p>Full-Stack Developer</p>
+
+          <div class="profile-divider"></div>
+
+          <div class="profile-detail">
+            <span>Based in</span>
+            <strong>India 🇮🇳</strong>
+          </div>
+          <div class="profile-detail">
+            <span>Education</span>
+            <strong>KL University</strong>
+          </div>
+          <div class="profile-detail">
+            <span>Focus</span>
+            <strong>Backend & Cloud</strong>
+          </div>
+
+          <div class="profile-card-bottom">
+            <span>BUILD · LEARN · SHIP</span>
+            <span>01 / 04</span>
           </div>
         </div>
-      </aside>
+
+        <div class="floating-chip chip-top">Java & Spring Boot</div>
+        <div class="floating-chip chip-bottom">Building scalable systems ↗</div>
+      </div>
     </section>
 
-    <section id="about" class="section reveal">
-      <div class="section-heading">
-        <p class="eyebrow">About Me</p>
-        <h2>Curious about systems, software, and data-driven problem solving.</h2>
+    <!-- QUICK STATS -->
+    <section class="stats container reveal" aria-label="Highlights">
+      <div class="stat-item">
+        <strong>9.38</strong>
+        <span>Academic CGPA</span>
       </div>
+      <div class="stat-item">
+        <strong>5+</strong>
+        <span>Projects explored</span>
+      </div>
+      <div class="stat-item">
+        <strong>Full-Stack</strong>
+        <span>Development focus</span>
+      </div>
+      <div class="stat-item">
+        <strong>Always</strong>
+        <span>Learning & building</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>Engineering with <span class="gradient-text">purpose.</span></h2>
+      </div>
+
       <div class="about-grid">
-        <p>
-          I am pursuing a Bachelor of Technology in Computer Science and Engineering at KL University,
-          Vijayawada, with a current CGPA of 9.38. My academic foundation includes Data Structures and
-          Algorithms, Database Management Systems, Operating Systems, Computer Networks, Cloud Computing,
-          Data Analytics and Visualization, and Full Stack Development.
-        </p>
-        <p>
-          I enjoy building practical applications that connect frontend usability with backend structure.
-          My work spans React and Node.js applications, machine learning workflows with Python, and
-          database architecture using SQL, PostgreSQL, NoSQL, and Elasticsearch.
-        </p>
+        <div class="about-main reveal">
+          <p class="about-lead">
+            I enjoy turning complex ideas into software that works
+            reliably in the real world.
+          </p>
+          <p>
+            I'm pursuing Computer Science and Engineering at KL University.
+            My interests span backend engineering, distributed systems,
+            database architecture and cloud technologies.
+          </p>
+          <p>
+            I like understanding how systems work beneath the interface —
+            from API design and authentication to database consistency,
+            deployment and reliability.
+          </p>
+        </div>
+
+        <div class="about-facts reveal">
+          <div class="fact-card">
+            <span class="mono-label">EDUCATION</span>
+            <h3>B.Tech — Computer Science</h3>
+            <p>KL University · 2024–2028</p>
+          </div>
+          <div class="fact-card">
+            <span class="mono-label">CURRENT INTERESTS</span>
+            <h3>Backend · Cloud · Distributed Systems</h3>
+            <p>Building beyond basic CRUD applications.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="projects" class="section reveal">
-      <div class="section-heading split-heading">
-        <div>
-          <p class="eyebrow">Projects</p>
-          <h2>Selected work across web development, machine learning, and databases.</h2>
-        </div>
-        <p class="section-note">Projects and capstones that show practical implementation across the stack.</p>
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 / TOOLKIT</p>
+        <h2>Technologies I <span class="gradient-text">work with.</span></h2>
+        <p class="section-description">
+          Tools and technologies I've used across my learning and projects.
+        </p>
       </div>
 
-      <div class="project-grid">
-        <article class="project-card">
-          <span class="project-tag">React + Node.js</span>
-          <h3>GriHom</h3>
-          <p>A home improvement service platform connecting users with service providers through dynamic listings, request management, responsive React interfaces, and RESTful Node.js APIs.</p>
-          <div class="project-actions">
-            <a class="button button-primary" href="https://deepak2006gupta.github.io/GriHom/" target="_blank" rel="noreferrer">View Demo</a>
-            <a class="button button-secondary" href="https://github.com/deepak2006gupta" target="_blank" rel="noreferrer">View GitHub</a>
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <span class="skill-number">01</span>
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span>Java</span><span>Python</span><span>C</span>
+            <span>C++</span><span>JavaScript</span><span>SQL</span>
           </div>
         </article>
-        <article class="project-card">
-          <span class="project-tag">HTML + CSS + JavaScript</span>
-          <h3>StudentManage</h3>
-          <p>A student management system with dedicated Admin, Faculty, and Student portals, role-based authentication flows, and an organized modular codebase for maintainability.</p>
-          <a class="button button-secondary" href="https://github.com/deepak2006gupta" target="_blank" rel="noreferrer">View GitHub</a>
+
+        <article class="skill-card reveal">
+          <span class="skill-number">02</span>
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span>Spring Boot</span><span>Node.js</span>
+            <span>Express.js</span><span>REST APIs</span>
+            <span>Spring Security</span><span>JWT</span>
+          </div>
         </article>
-        <article class="project-card">
-          <span class="project-tag">Python + Scikit-learn</span>
-          <h3>Advanced Machine Learning Pipeline</h3>
-          <p>An IBM Professional Capstone project covering supervised, unsupervised, and deep learning models, with EDA, feature engineering, classification, regression, time-series, and survival analysis.</p>
-          <a class="button button-secondary" href="mailto:2400030550cse1@gmail.com?subject=Advanced%20Machine%20Learning%20Pipeline%20Discussion">Discuss project</a>
+
+        <article class="skill-card reveal">
+          <span class="skill-number">03</span>
+          <h3>Frontend</h3>
+          <div class="skill-tags">
+            <span>HTML</span><span>CSS</span>
+            <span>JavaScript</span><span>React</span>
+          </div>
         </article>
-        <article class="project-card">
-          <span class="project-tag">PostgreSQL + Elasticsearch</span>
-          <h3>Scalable Database Systems Architecture</h3>
-          <p>A University of Michigan capstone focused on high-scale database design, hybrid SQL and NoSQL architecture, NLP, JSON processing, and query performance optimization.</p>
-          <a class="button button-secondary" href="mailto:2400030550cse1@gmail.com?subject=Scalable%20Database%20Systems%20Architecture%20Discussion">Discuss project</a>
+
+        <article class="skill-card reveal">
+          <span class="skill-number">04</span>
+          <h3>Databases</h3>
+          <div class="skill-tags">
+            <span>PostgreSQL</span><span>MySQL</span>
+            <span>MongoDB</span><span>DynamoDB</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <span class="skill-number">05</span>
+          <h3>Cloud & DevOps</h3>
+          <div class="skill-tags">
+            <span>AWS</span><span>Docker</span>
+            <span>Kubernetes</span><span>Helm</span>
+            <span>Git</span><span>GitHub</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <span class="skill-number">06</span>
+          <h3>Core Concepts</h3>
+          <div class="skill-tags">
+            <span>DSA</span><span>OOP</span>
+            <span>DBMS</span><span>Networking</span>
+            <span>Microservices</span>
+          </div>
         </article>
       </div>
     </section>
 
-    <section id="skills" class="section reveal">
-      <div class="section-heading">
-        <p class="eyebrow">Skills</p>
-        <h2>The tools and concepts I use to build reliable software.</h2>
+    <!-- PROJECTS -->
+    <section class="section container" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Things I've <span class="gradient-text">built.</span></h2>
+        <p class="section-description">
+          Engineering projects focused on backend systems, AI,
+          application security and full-stack development.
+        </p>
       </div>
-      <div class="skill-list" id="skillList">
-        <span>Python</span>
-        <span>C++</span>
-        <span>Java</span>
-        <span>JavaScript</span>
-        <span>SQL</span>
-        <span>React</span>
-        <span>Node.js</span>
-        <span>Git</span>
-        <span>GitHub</span>
-        <span>REST APIs</span>
-        <span>Database Design</span>
-        <span>Data Structures & Algorithms</span>
+
+      <div class="projects-grid">
+
+        <!-- FEATURED 01: CINEPASS -->
+        <article class="project-card project-featured reveal">
+          <div class="project-topline">
+            <span class="project-index">01 — BACKEND ENGINEERING</span>
+            <span class="project-status">FEATURED</span>
+          </div>
+
+          <div class="project-visual visual-cinepass">
+            <span class="visual-symbol">CP<span>_</span></span>
+            <span class="visual-caption">TICKETING SYSTEM</span>
+          </div>
+
+          <div class="project-content">
+            <h3>CinePass</h3>
+            <p>
+              A microservices-based entertainment ticketing platform
+              featuring secure booking workflows, seat allocation,
+              concurrency-aware seat locking and service discovery.
+            </p>
+
+            <div class="project-tags">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>PostgreSQL</span>
+              <span>Microservices</span>
+              <span>JWT</span>
+            </div>
+
+            <a href="https://github.com/deepak2006gupta/Cinepass-Backend"
+              target="_blank" rel="noopener noreferrer"
+              class="project-link">Explore project ↗</a>
+          </div>
+        </article>
+
+        <!-- FEATURED 02: VIDSTREAM -->
+        <article class="project-card reveal">
+          <div class="project-topline">
+            <span class="project-index">02 — BACKEND & RELIABILITY</span>
+            <span class="project-status">FEATURED</span>
+          </div>
+
+          <div class="project-visual visual-vidstream">
+            <span class="visual-symbol">VS<span>_</span></span>
+            <span class="visual-caption">STREAMING BACKEND</span>
+          </div>
+
+          <div class="project-content">
+            <h3>VidStream</h3>
+            <p>
+              A Node.js backend with authentication, MongoDB integration,
+              automated testing, health checks, database resilience
+              and graceful application shutdown.
+            </p>
+
+            <div class="project-tags">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>MongoDB</span>
+              <span>Vitest</span>
+              <span>REST API</span>
+            </div>
+
+            <a href="https://github.com/deepak2006gupta/stream-backend"
+              target="_blank" rel="noopener noreferrer"
+              class="project-link">Explore project ↗</a>
+          </div>
+        </article>
+
+        <!-- FEATURED 03: SENICARE -->
+        <article class="project-card reveal">
+          <div class="project-topline">
+            <span class="project-index">03 — AI & MULTI-AGENT SYSTEMS</span>
+            <span class="project-status">FEATURED</span>
+          </div>
+
+          <div class="project-visual">
+            <span class="visual-symbol">SC<span>_</span></span>
+            <span class="visual-caption">ELDERCARE AI</span>
+          </div>
+
+          <div class="project-content">
+            <h3>SeniCare — ElderCare AI</h3>
+            <p>
+              An explainable multi-agent care decision prototype
+              designed to evaluate simulated risk scenarios,
+              coordinate care recommendations and demonstrate
+              family notifications.
+            </p>
+
+            <div class="project-tags">
+              <span>React</span>
+              <span>AI Agents</span>
+              <span>Python</span>
+              <span>FastAPI</span>
+            </div>
+
+            <a href="https://github.com/deepak2006gupta/SeniCare"
+              target="_blank" rel="noopener noreferrer"
+              class="project-link">Explore project ↗</a>
+          </div>
+        </article>
+
+        <!-- ADDITIONAL 04: E-VOTING -->
+        <article class="project-card reveal">
+          <div class="project-topline">
+            <span class="project-index">04 — SECURITY & BACKEND</span>
+            <span class="project-status">PROJECT</span>
+          </div>
+
+          <div class="project-visual">
+            <span class="visual-symbol">EV<span>_</span></span>
+            <span class="visual-caption">ONLINE VOTING SYSTEM</span>
+          </div>
+
+          <div class="project-content">
+            <h3>E-Voting System</h3>
+            <p>
+              An online voting application featuring user authentication,
+              protected voting APIs, election management and
+              one-vote-per-user rules.
+            </p>
+
+            <div class="project-tags">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>MongoDB</span>
+              <span>JWT</span>
+              <span>bcrypt</span>
+            </div>
+
+            <a href="https://github.com/deepak2006gupta/E-Voting"
+              target="_blank" rel="noopener noreferrer"
+              class="project-link">Explore project ↗</a>
+          </div>
+        </article>
+
+        <!-- ADDITIONAL 05: E-LEARNING -->
+        <article class="project-card reveal">
+          <div class="project-topline">
+            <span class="project-index">05 — FULL-STACK DEVELOPMENT</span>
+            <span class="project-status">PROJECT</span>
+          </div>
+
+          <div class="project-visual">
+            <span class="visual-symbol">EL<span>_</span></span>
+            <span class="visual-caption">ONLINE LEARNING PLATFORM</span>
+          </div>
+
+          <div class="project-content">
+            <h3>E-Learning Platform</h3>
+            <p>
+              A MERN-based learning platform with course management,
+              student enrollments, quizzes and certificate functionality.
+            </p>
+
+            <div class="project-tags">
+              <span>MongoDB</span>
+              <span>Express</span>
+              <span>React</span>
+              <span>Node.js</span>
+            </div>
+
+            <a href="https://github.com/deepak2006gupta/E-learning-platform"
+              target="_blank" rel="noopener noreferrer"
+              class="project-link">Explore project ↗</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="projects-footer reveal">
+        <p>Interested in the code behind these projects?</p>
+        <a href="https://github.com/deepak2006gupta"
+          target="_blank" rel="noopener noreferrer"
+          class="btn btn-secondary">Explore GitHub ↗</a>
       </div>
     </section>
 
-    <section id="certifications" class="section reveal">
-      <div class="section-heading">
-        <p class="eyebrow">Certifications</p>
-        <h2>Recent learning milestones and achievements.</h2>
+    <!-- EDUCATION & EXPERIENCE -->
+    <section class="section container" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow">04 / EXPERIENCE & EDUCATION</p>
+        <h2>Growing through <span class="gradient-text">building.</span></h2>
+        <p class="section-description">
+          Combining academic foundations with practical industry experience
+          and hands-on technology development.
+        </p>
       </div>
-      <div class="project-grid">
-        <article class="project-card">
-          <span class="project-tag">IBM</span>
-          <h3>Machine Learning Professional Certificate</h3>
-          <p>Completed a 6-course professional certificate focused on applied machine learning workflows, model development, and data-driven problem solving.</p>
+
+      <div class="timeline">
+
+        <!-- AI TRAINING INTERNSHIP -->
+        <article class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="mono-label">PAID INTERNSHIP · MAY – JUL 2026</span>
+            <h3>AI Training Intern</h3>
+            <p class="timeline-company">Midcentury Labs, Inc.</p>
+            <p>
+              Successfully completed a paid internship focused on
+              AI training and related data operations, gaining
+              practical exposure to AI training workflows and
+              data-related processes.
+            </p>
+            <div class="project-tags">
+              <span>AI Training</span>
+              <span>Data Operations</span>
+              <span>AI Workflows</span>
+            </div>
+          </div>
         </article>
-        <article class="project-card">
-          <span class="project-tag">University of Michigan</span>
-          <h3>PostgreSQL for Everybody Specialization</h3>
-          <p>Completed a specialization covering PostgreSQL, relational database design, SQL, JSON processing, and practical database application development.</p>
+
+        <!-- EDUCATION -->
+        <article class="timeline-item reveal">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="mono-label">EDUCATION · 2024–2028</span>
+            <h3>B.Tech in Computer Science and Engineering</h3>
+            <p class="timeline-company">KL University</p>
+            <p>
+              Pursuing computer science with a focus on software
+              development, data structures, algorithms, databases,
+              networking and distributed systems.
+            </p>
+            <div class="project-tags">
+              <span>CGPA: 9.38</span>
+              <span>Computer Science</span>
+            </div>
+          </div>
         </article>
-        <article class="project-card">
-          <span class="project-tag">NPTEL | IIT Madras</span>
-          <h3>Introduction to Machine Learning</h3>
-          <p>Completed the NPTEL Online Certification from IIT Madras, strengthening core concepts in machine learning and analytical modeling.</p>
-        </article>
+
       </div>
     </section>
 
-    <section id="contact" class="section contact reveal">
-      <div class="section-heading">
-        <p class="eyebrow">Contact</p>
-        <h2>Let's connect about internships, projects, and collaboration.</h2>
+    <!-- CERTIFICATIONS -->
+    <section class="section container" id="certifications">
+      <div class="section-heading reveal">
+        <p class="eyebrow">05 / CERTIFICATIONS</p>
+        <h2>Learning beyond the <span class="gradient-text">classroom.</span></h2>
       </div>
-      <div class="contact-grid">
-        <div class="contact-copy">
-          <p>
-            If you have an internship opportunity, technical collaboration, or project idea, send a
-            message and I'll respond as soon as possible.
-          </p>
-          <ul class="contact-links">
-            <li><a href="mailto:2400030550cse1@gmail.com">2400030550cse1@gmail.com</a></li>
-            <li><a href="tel:+919798971858">+91 9798971858</a></li>
-            <li><a href="https://www.linkedin.com/in/deepak-prasad-gupta" target="_blank" rel="noreferrer">LinkedIn</a></li>
-            <li><a href="https://github.com/deepak2006gupta" target="_blank" rel="noreferrer">GitHub</a></li>
-          </ul>
+
+      <div class="certification-list">
+        <div class="certification-item reveal">
+          <div><span class="cert-icon">01</span></div>
+          <div>
+            <h3>AWS Certified Cloud Practitioner</h3>
+            <p>Amazon Web Services (AWS)</p>
+          </div>
+          <span class="cert-arrow">↗</span>
         </div>
 
-        <form class="contact-form" id="contactForm">
-          <label>
-            <span>Name</span>
-            <input type="text" name="name" placeholder="Your name" required />
-          </label>
-          <label>
-            <span>Email</span>
-            <input type="email" name="email" placeholder="you@example.com" required />
-          </label>
-          <label>
-            <span>Message</span>
-            <textarea name="message" rows="5" placeholder="Tell me about your opportunity or project" required></textarea>
-          </label>
-          <button class="button button-primary" type="submit">Send Message</button>
-          <p class="form-note" id="formNote" aria-live="polite"></p>
-        </form>
+        <div class="certification-item reveal">
+          <div><span class="cert-icon">02</span></div>
+          <div>
+            <h3>IBM Machine Learning Professional Certificate</h3>
+            <p>IBM · Coursera</p>
+          </div>
+          <span class="cert-arrow">↗</span>
+        </div>
+
+        <div class="certification-item reveal">
+          <div><span class="cert-icon">03</span></div>
+          <div>
+            <h3>PostgreSQL for Everybody Specialization</h3>
+            <p>University of Michigan · Coursera</p>
+          </div>
+          <span class="cert-arrow">↗</span>
+        </div>
+
+        <div class="certification-item reveal">
+          <div><span class="cert-icon">04</span></div>
+          <div>
+            <h3>Introduction to Machine Learning</h3>
+            <p>NPTEL · IIT Madras</p>
+          </div>
+          <span class="cert-arrow">↗</span>
+        </div>
       </div>
     </section>
+
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <div class="contact-panel reveal">
+        <p class="eyebrow">06 / GET IN TOUCH</p>
+        <h2>Have an idea?<br><span class="gradient-text">Let's build it.</span></h2>
+        <p>
+          Interested in software engineering opportunities,
+          collaborations or building something meaningful?
+          I'd love to hear from you.
+        </p>
+
+        <div class="contact-layout">
+          <div class="contact-details">
+            <a href="mailto:2400030550cse1@gmail.com">
+              2400030550cse1@gmail.com ↗
+            </a>
+            <a href="https://www.linkedin.com/in/deepak-prasad-gupta-a37b7b317/"
+               target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/deepak2006gupta"
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+
+          <form id="contactForm" class="contact-form">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text"
+                   placeholder="Deepak Gupta" required maxlength="100">
+
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email"
+                   placeholder="deepak@example.com" required maxlength="254">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message"
+                      placeholder="Tell me about your idea..."
+                      rows="4" required maxlength="3000"></textarea>
+
+            <button type="submit" class="btn btn-primary">
+              Send message <span>↗</span>
+            </button>
+            <p id="formNote" class="form-note" role="status"
+               aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
-    <span aria-hidden="true">&uarr;</span>
-  </button>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark">DG</span>
+        <span>Deepak Gupta<span class="brand-dot">.</span></span>
+      </a>
 
-  <footer class="footer">
-    <p>Built with HTML, CSS, and JavaScript.</p>
-    <a href="#home">Back to top</a>
+      <p>Designed & built with intention.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+    <div class="container copyright">
+      © <span id="currentYear"></span> Deepak Gupta. All rights reserved.
+    </div>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>
